@@ -193,11 +193,6 @@ Live badges below query public GitHub repository metadata through Shields.io. Th
   alt="GitHub contribution streak"
 />
 
-<img
-  src="https://github-readme-activity-graph.vercel.app/graph?username=Manoj-11-Dahal&bg_color=080D1A&color=D7E2F0&line=00D4FF&point=FF4D9D&area=true&hide_border=true"
-  width="98%"
-  alt="GitHub contribution activity graph"
-/>
 
 </div>
 
